@@ -206,6 +206,7 @@ pytest tests/ -v
 | **Weights & Biases Weave** | Lightweight AI application tracing, scoring, and evaluation | [Docs](https://wandb.ai/site/weave) |
 | **Braintrust** | Enterprise evaluation platform, logging proxy, and prompt playground | [Docs](https://www.braintrust.dev/) |
 | **OpenLLMetry** | OpenTelemetry-based instrumentation for LLM applications | [GitHub](https://github.com/traceloop/openllmetry) |
+| **NeoMundi n8n connector** | Compares observations from matching agent steps across two n8n missions, with a reproducible local fixture | [GitHub](https://github.com/neomundi-io/n8n-nodes-neomundi) |
 
 ---
 
